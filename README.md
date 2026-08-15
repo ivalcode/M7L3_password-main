@@ -25,5 +25,5 @@ pytest
 ```
 
 ## Автор
-
+Egor Vavilin
 Kodland
